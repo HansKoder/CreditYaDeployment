@@ -14,15 +14,17 @@ Create a network
 docker network create credit_network
 ```
 
-## Running
+## Before running
 
 ```bash
-docker-compose -f creditya-service.yml up -d --remove-orphans
+chmod +x ./running.sh
 ```
 
+### Image was created successful
+Each microservice should have created its own image using setup.sh, you need to check readme.md section docker
 
 ## Running
 
 ```bash
-docker-compose -f creditya-service.yml down --remove-orphans
+./running.sh
 ```

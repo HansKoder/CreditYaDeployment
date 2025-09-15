@@ -100,7 +100,7 @@ services:
   # Loan Service
 
   creditya_loan_service:
-    image: creditya-loan-service:0.2-snapshot
+    image: creditya-loan-service:0.1-snapshot
     container_name: credit_loan_service
     ports:
       - "9082:9082"

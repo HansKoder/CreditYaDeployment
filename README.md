@@ -17,14 +17,24 @@ docker network create credit_network
 ## Before running
 
 ```bash
-chmod +x ./running.sh
+chmod +x ./start.sh
 ```
 
-### Image was created successful
+```bash
+chmod +x ./stop.sh
+```
+
+### Check Images
 Each microservice should have created its own image using setup.sh, you need to check readme.md section docker
 
-## Running
+## Start containers
 
 ```bash
-./running.sh
+./start.sh
+```
+
+## Kill containers
+
+```bash
+./stop.sh
 ```

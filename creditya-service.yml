@@ -3,7 +3,7 @@ services:
   # Environment User Service
   creditya_auth_service:
     image: creditya-auth-service:0.1-snapshot
-    container_name: credit_auth_service
+    container_name: credit-auth-service
     ports:
       - "9080:9080"
     deploy:
@@ -101,7 +101,7 @@ services:
 
   creditya_loan_service:
     image: creditya-loan-service:0.1-snapshot
-    container_name: credit_loan_service
+    container_name: credit-loan-service
     ports:
       - "9082:9082"
     environment:
